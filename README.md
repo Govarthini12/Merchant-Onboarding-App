@@ -236,6 +236,4 @@ For questions or support, please contact:
 - [ ] Mobile app development
 - [ ] Enhanced security features
 
----
-
-**Made with ❤️ by Govarthini12**
+--------
